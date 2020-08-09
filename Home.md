@@ -1,5 +1,7 @@
 Quick wiki to show the screenshots of the text user interface of the python script used to setup the nodes.
 
+You can also find step by step instructions in the other Wiki pages included in this project.
+
 First main screen where you can: set the serial port/baudrate, set the node address, check node version, load data from eeprom, store data to eeprom and clear eeprom.
 
 ![Main screen](https://github.com/manu-fwi/RR-duino/blob/master/pictures/pico_rr_duino_main_screen.png)
