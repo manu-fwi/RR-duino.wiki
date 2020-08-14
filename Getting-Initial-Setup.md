@@ -4,7 +4,7 @@ The following assumes you are on a Linux PC or RasperryPi.
 
 GIT clone https://github.com/manu-fwi/RR-duino project
 
-`git clone ttps://github.com/manu-fwi/RR-duino`
+`git clone https://github.com/manu-fwi/RR-duino`
 
   NOTE: If you already downloaded it, you can run 'git pull' to make sure you have the latest.
 
