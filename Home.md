@@ -2,7 +2,7 @@ Quick wiki to show the screenshots of the text user interface of the python scri
 
 You can also find step by step instructions in the other Wiki pages included in this project.
 
-First main screen where you can: set the serial port/baudrate, set the node address, check node version, load data from eeprom, store data to eeprom and clear eeprom.
+First main screen where you can: set the serial port/baudrate, set the node address, check node version, load data from eeprom, store data to eeprom and clear eeprom. You can also select several menus from the buttons: sensors and turnouts setup, test your setup (standalone, no need to have JMRI running, just direct trials of commands), and then the backup menus (restore configuration from a file or backup current configuration in a file) that enable you to quickly reset a borked node to a saved configuration (see corresponding wiki pages).
 
 ![Main screen](https://github.com/manu-fwi/RR-duino/blob/master/pictures/pico_rr_duino_main_screen.png)
 
