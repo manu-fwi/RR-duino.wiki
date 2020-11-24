@@ -10,3 +10,11 @@ There you can set the subaddress of the turnout (a number between 1 and 62 that 
 When you are satisfied press "commit turnout" and it will appear in the list on the right side.
 
 To fine tune the angles to position the turnout, select the turnout in the list and press the buttons below the list to set the position and correct the values from what you find is best for your turnout.
+
+# Testing a turnout
+
+Click on the test setup button in the main menu:
+
+![Test setup button](https://github.com/manu-fwi/RR-duino/blob/master/pictures/testSetup.png)
+
+The next window lets you do the testing:[TODO]
