@@ -6,4 +6,4 @@ This wiki has several parts:
 
 - JMRI_RR_duino: talks about the jython script to execute inside jmri to enable direct communication between JMRI and RRduino nodes
 
-- RR_duino_jmri_monitor: talks about the python script that sits between the JMRI jython script (JMRI_RR_duino.py) and the esp8266 controlling the RRduino nodes busses.
+- jmri_to_rr_duino_busses: talks about the python script that sits between the JMRI jython script (JMRI_RR_duino.py) and the esp8266 controlling the RRduino nodes busses.
