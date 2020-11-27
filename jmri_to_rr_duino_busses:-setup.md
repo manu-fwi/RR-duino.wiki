@@ -16,7 +16,9 @@ These options are there if you want to speed up the process by designing address
 
 There are more options but the defaults should be good for normal use.
 
-#### When starting you should see this:
+#### Run the script from a terminal: `python3 jmri_to_rr_duino_busses.py`
+
+You should get this line in the console
 
 RR_duino_monitor listening on  192.168.0.22  at ports  50010 and 50011
 
