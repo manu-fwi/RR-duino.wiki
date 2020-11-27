@@ -19,5 +19,7 @@ Set the following:
   
 ![](https://raw.githubusercontent.com/manu-fwi/RR-duino/master/pictures/pico_rr_duino_set_address.png)
 
-The address is now stored, you can disconnect and unground pin2.
+The address is now stored, you can disconnect and unground pin 2.
+
+As a side note: if you have several nodes connected (eg if they are on a rs485 bus), make sure you only set one address at a time (only one node can have its pin 2 grounded at a time) to avoid any confusion.
 
