@@ -8,7 +8,7 @@
     #define SERVER_IP "192.168.0.22"
     #define SERVER_PORT 50011
 
-Replace 192.168.0.22 by the IP Address of the computer running the "jmri-RR-duino/RR_duino_jmri_monitor.py" python script.
+Replace 192.168.0.22 by the IP Address of the computer running the "jmri-RR-duino/RR_duino_jmri_monitor.py" python script and correclty sets your WiFi information.
 
 ### Once running
 
