@@ -7,6 +7,8 @@ Change to the config tool directory
 
 ### Configure node address
 
+<b>Before anything else make sure pin 2 is grounded on your node.</b>
+
 Set the following:
   - Set port to /dev/ttyUSB0 (or whatever shows in the previous step)
   - Set port speed to 38400
