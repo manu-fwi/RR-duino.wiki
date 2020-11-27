@@ -9,9 +9,16 @@ GIT clone https://github.com/manu-fwi/RR-duino project
   NOTE: If you already downloaded it, you can run 'git pull' to make sure you have the latest.
 
 ### Extra software
+
+Install serial module for python: 
+
+`sudo pip3 install pyserial`
+
 Install picotui module for python.
 
 `sudo pip3 install picotui`
+
+This is needed to run pico_rr_duino_setup.py (this script can completely setup any node).
 
 ### Connect Arduino to PRi and Prepare Node
 1. Add jumper between pin 2 and GND on Arduino
