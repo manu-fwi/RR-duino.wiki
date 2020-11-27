@@ -1,6 +1,6 @@
-# This sketch enables an ESP8266 to control a bus (rs485 for example) of RR-duino nodes in order to connect them to JMRI.
+### This sketch enables an ESP8266 to control a bus (rs485 for example) of RR-duino nodes in order to connect them to JMRI.
 
-# Before uploading the sketch you must set this in config.h:
+### Before uploading the sketch you must set this in config.h:
 
 #define WIFISSID "YOUR SSID"
 #define WIFIPASS "YOUR PASSWD"
@@ -10,7 +10,7 @@
 
 Replace 192.168.0.22 by the IP Address of the computer running the "jmri-RR-duino/RR_duino_jmri_monitor.py" python script.
 
-# Once running
+### Once running
 
 The led on the esp8266 will blink rapidly when waiting for WiFi connection and once a second when connected to the WiFi.
 
