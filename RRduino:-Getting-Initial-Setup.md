@@ -23,7 +23,7 @@ This is needed to run pico_rr_duino_setup.py (this script can completely setup a
 ### Connect Arduino to PRi and Prepare Node
 1. Add jumper between pin 2 and GND on Arduino
 2. Plugin USB of Arduino to USB port on RPi
-3. Find /dev port plugged into. Run 'dmsg' and look for a line like the following.
+3. Find /dev port plugged into. Run 'dmesg' and look for a line like the following.
 
 It might look like this.
 
