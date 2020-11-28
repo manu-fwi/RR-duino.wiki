@@ -11,9 +11,9 @@ jmri_to_rr_duino_busses.cfg: this is a JSON formatted object, as below
     "nodes_addresses":{"1":[1,2,3,4,5,6,7,8,9,10]}
     }
 
-"busses_config" option: a dictionnary of busses numbers and auto-discover option; that is {"1":false,"3":true} means that bus number 1 has auto-discover disable and bus number 3 has it enabled.
+"busses_config" option: a dictionnary of busses numbers and auto-discover option; that is {"1":false,"3":true} means that bus number 1 has auto-discover disabled and bus number 3 has it enabled.
 
-"nodes_addresses" option: a dictionnary of busses numbers and a list of expected nodes addresses; that is {"1":[1,2,8,12,45]} means that nodes with addresses 1,2,8,12 and 45 must be looked up in priority. Other addresses will be tried unless auto-discovery is disables (see above).
+"nodes_addresses" option: a dictionnary of busses numbers and a list of expected nodes addresses; that is {"1":[1,2,8,12,45]} means that nodes with addresses 1,2,8,12 and 45 must be looked up in priority for bus number 1. Other addresses will be tried unless auto-discovery is disabled (see above).
 
 An empty config file `{}` is OK. Busses should report their presence and auto-discovery will be assumed so nodes on the busses will be found.
 These options are there if you want to speed up the process by designing addresses to look up in priority using "nodes_addresses" options and if you want to disable auto-discovery.
