@@ -1,3 +1,7 @@
+#### What is it for?
+
+This script can be run on any computer, it is a small server to which JMRI connects (via the JMRI_RR_duino.py jython script) and any RR_duino busses through a controller node (ESP8266 running the RR_duino_controller sketch). It will route the JMRI orders to the correct bus through the ESP8266, and also the other way around, it will report all state changes from the nodes on the different busses.
+
 #### Config file: 
 
 jmri_to_rr_duino_busses.cfg: this is a JSON formatted object, as below
